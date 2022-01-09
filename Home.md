@@ -1,5 +1,5 @@
 Welcome to the Pokemon-Game wiki!
-Here you can see some pictures of our game and a link to short clip .
+Here you can see some pictures of our game and a short (GIF) clip .
 
 
  
